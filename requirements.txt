@@ -1,0 +1,7 @@
+# Core numerical + vision
+numpy>=1.23
+opencv-python>=4.8
+
+# TensorFlow 2.x with bundled tf.keras (CPU build).
+# If you want GPU via pip, see README (tensorflow[and-cuda]).
+tensorflow==2.15.1
